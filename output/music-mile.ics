@@ -6,4 +6,31 @@ METHOD:PUBLISH
 X-WR-CALNAME:Music Mile Calendar
 X-WR-CALDESC:Live music events in Calgary's Music Mile
 X-WR-TIMEZONE:America/Edmonton
+BEGIN:VEVENT
+UID:c-square_scraped_1796678345515_0.5357745899114008@musicmile.local
+DTSTAMP:20261207T211906Z
+DTSTART:20011212T000000Z
+SUMMARY:East Village Engagement Team Pop Up @ C-Square (Celebration Square)
+LOCATION:4 St & 7 Ave SE\, East Village
+URL:https://www.evexperience.com/
+CATEGORIES:Live Music
+END:VEVENT
+BEGIN:VEVENT
+UID:c-square_scraped_1796678345515_0.4919569185503636@musicmile.local
+DTSTAMP:20261207T211906Z
+DTSTART:20011213T000000Z
+SUMMARY:East Village Engagement Team Pop Up @ C-Square (Celebration Square)
+LOCATION:4 St & 7 Ave SE\, East Village
+URL:https://www.evexperience.com/
+CATEGORIES:Live Music
+END:VEVENT
+BEGIN:VEVENT
+UID:c-square_scraped_1796678345516_0.2573507676018094@musicmile.local
+DTSTAMP:20261207T211906Z
+DTSTART:20011213T000000Z
+SUMMARY:St. Patrick’s Island Nature Series: Birding @ C-Square (Celebration Square)
+LOCATION:4 St & 7 Ave SE\, East Village
+URL:https://www.evexperience.com/
+CATEGORIES:Live Music
+END:VEVENT
 END:VCALENDAR
